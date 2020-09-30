@@ -18,7 +18,7 @@ I will regularly make myself available on Discord to answer questions.
 
 ## Assignments
 
-You have the option of completing the Firebase Assignment Track
+You have the option of completing the Firebase Assignment Track (defined below)
 or defining your own research and development project.
 Here are some ideas for alternative projects you can do.
 
