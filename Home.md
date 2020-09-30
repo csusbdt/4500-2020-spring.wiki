@@ -16,6 +16,21 @@ Office hours        : by appointment
 I will regularly make myself available on Discord to answer questions.
 <!-- [Click here to join the Discord server.](https://discord.gg/RntNse4) -->
 
+## Core Assignments
+
+The following assignments must be completed in this course.  They can be completed by searching for relevant documentation, tutorials and articles.
+
+1) _Git._  Create a remote git repository on [GitHub](https://github.com/) and use this for remainder of the course.  Maintain all code you write throughout this course in your remote repository. Each time you send me an email, I will look at your repository to see the state of your work. So that I can access your repository without searching for it, include a link to your remote repository _in all emails you send to me._ If you set your repository to be private, then add me as a collaborator (my GitHub id is _csusbdt_).
+1) _JSON._ Create a simple Node.js program or Web page script element that illustrates the use of the predefined javascript functions `JSON.parse` and `JSON.stringify`.
+1) _API._ Create a simple Node.js program or Web page script element that retrieves information from some Internet connected RESTful API.
+
+
+| Assignment                | Points |
+|---------------------------|:------:|
+| Git                       | 10     |
+| JSON                      | 10     |
+| API                       | 10     |
+
 ## Assignments
 
 You have the option of completing the Firebase Assignment Track (defined below)
