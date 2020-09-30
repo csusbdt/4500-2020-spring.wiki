@@ -20,32 +20,30 @@ I will regularly make myself available on Discord to answer questions.
 
 You have the option of completing the Firebase Assignment Track (defined below)
 or defining your own research and development project.
-Here are some ideas for alternative projects you can do.
+In addition to the Firebase project, here are some ideas for alternative projects:
 
-* A video game that makes use of the internet in some way, such as game saves, downloadable content, social media integration, multiplayer, etc.  It can be a game implemented as a Web app, a mobile app or a desktop app built with a game engine such as Unity, Unreal Engine, GameMaker, etc.
-* A Web app or mobile app to support a business that you, a family member or a friend is interested in.
-* A Web app or mobile app project you are doing or planning to do at work.
-* Research into and experimentation with technologies you find interesting, such as React, Node.js, Laravel, Heroku, Facebook, etc.
+* A video game that makes use of the internet in some way, such as game saves, downloadable content, social media integration, multiplayer, etc.  It can be a game implemented as a Web app, a mobile app or as a desktop app built with a game engine such as Unity, Unreal Engine, GameMaker, etc.
+* A Web app or mobile app to support a business.
+* Research and experimentation to help with a Web app or mobile app you are responsible for at work.
+* Research and experimentation with technologies you find interesting, such as React, Node.js, Laravel, Heroku, Facebook, etc.
 
-If you want to define your own assignments, you should email to me a description of what you propose to do.
+If you want to define your own project separate from the Firebase track, you should email me a description of what you propose to do.
 If I accept your proposal, you're good to go.  However, you must still maintain source code in a repository that I can access,
-and submit progress reports that reference changes to the files and folders in your repository that demonstrate your progress since the previous progress report.
+and you must submit progress reports that reference changes to the files and folders in your repository that demonstrate continuous progress.
 
 ## Progress Reports
 
 There are 8 progress reports that you need to submit for this course.
-Submission is done by email to dturner@csusb.edu.
 
 _Submission Instructions_
 
-* In each progress report submission window, send me an email by the due date that briefly describes your progress. (Do not attachments.)
-* Include a link to your source code repository in __every__ email you send to me.
-* In the email, identify the files or folders in your repository that contain changes from the last report.
-* Progress can be reported for multiple assignments and for assignments that were already completed.
-* __I will not accept late submissions of progress reports.__
 * Submissions are done by email to dturner@csusb.edu.
+* Do not send attachments.  Just write it up directly in the email.
+* Briefly describe what you did since your last progress report.
+* Include a link to your source code repository in __every__ email.
+* __I will not accept late submissions of progress reports.__
 * If your work is a running system that I can access in a browser, include a link to it.
-* Progress report email deadlines and point values are as follows.
+* Progress report submission windows and point values are as follows.
 
 | Email              |  Deadline  | Points |
 |--------------------|------------|:------:|
@@ -66,7 +64,7 @@ I will not accept claims of completing multiple assignments in the email submiss
 
 ## Firebase Assignment Track
 
-Course assignments can be completed by researching the topics on the Internet.
+The following assignments can be completed by searching for relevant documentation, tutorials and articles.
 
 1) _Git._  Create a remote git repository on [GitHub](https://github.com/) and use this for remainder of the course.  Maintain all code you write throughout this course in your remote repository. Each time you send me an email, I will look at your repository to see the state of your work. So that I can access your repository without searching for it, include a link to your remote repository _in all emails you send to me._ If you set your repository to be private, then add me as a collaborator (my GitHub id is _csusbdt_).
 1) _HTML._ Write code that demonstrates your understanding of HTML.
