@@ -27,6 +27,10 @@ Here are some ideas for alternative projects you can do.
 * A Web app or mobile app project you are doing or planning to do at work.
 * Research into and experimentation with technologies you find interesting, such as React, Node.js, Laravel, Heroku, Facebook, etc.
 
+If you want to define your own assignments, you should email to me a description of what you propose to do.
+If I accept your proposal, you're good to go.  However, you must still maintain source code in a repository that I can access,
+and submit progress reports that reference changes to the files and folders in your repository that demonstrate your progress since the previous progress report.
+
 ## Progress Reports
 
 There are 8 progress reports that you need to submit for this course.
