@@ -16,6 +16,17 @@ Office hours        : by appointment
 I will regularly make myself available on Discord to answer questions.
 <!-- [Click here to join the Discord server.](https://discord.gg/RntNse4) -->
 
+## Assignments
+
+You have the option of completing the Firebase Assignment Track
+or defining your own research and development project.
+Here are some ideas for alternative projects you can do.
+
+* A video game that makes use of the internet in some way, such as game saves, downloadable content, social media integration, multiplayer, etc.  It can be a game implemented as a Web app, a mobile app or a desktop app built with a game engine such as Unity, Unreal Engine, GameMaker, etc.
+* A Web app or mobile app to support a business that you, a family member or a friend is interested in.
+* A Web app or mobile app project you are doing or planning to do at work.
+* Research into and experimentation with technologies you find interesting, such as React, Node.js, Laravel, Heroku, Facebook, etc.
+
 ## Progress Reports
 
 There are 8 progress reports that you need to submit for this course.
