@@ -45,9 +45,11 @@ _Submission Instructions_
 * If your work is a running system that I can access in a browser, include a link to it.
 * Progress report submission windows and point values are as follows.
 
-| Email              |  Deadline  | Points |
-|--------------------|------------|:------:|
-| Progress Report 1  |    Aug 31  |    4   |
+_Submission Windows_
+
+| Email              |  Submission Window  | Points |
+|--------------------|---------------------|:------:|
+| Progress Report 1  |    A to B  |    4   |
 | Progress Report 2  |    Sep 14  |    8   |
 | Progress Report 3  |    Sep 28  |    8   |
 | Progress Report 4  |    Oct 12  |    8   |
@@ -56,11 +58,15 @@ _Submission Instructions_
 | Progress Report 7  |    Nov 23  |    8   |
 | Progress Report 8  |    Dec  7  |    8   |
 
-__Important:__
+__Important__
 
-Reported progress must be evidenced by changes to your repository. If there are no meaningful changes that demonstrate progress, then you receive zero points for the progress report.  To demonstrate progress, you should normally push source code experiments into your remote repository, but you may also report progress by pushing your research notes into your repository.
+Reported progress must be evidenced by changes to your repository. If there are no meaningful changes that demonstrate progress, then you receive zero points for the progress report.  To demonstrate progress, you should normally push source code experiments into your remote repository but you may also report progress by pushing your research notes.
 
 I will not accept claims of completing multiple assignments in the email submission periods at the end of the semester.
+
+__Advice__
+
+Submit reports at the start of their submission windows.
 
 ## Firebase Assignment Track
 
