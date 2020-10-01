@@ -49,7 +49,7 @@ and you must submit progress reports that reference changes to the files and fol
 
 ## Firebase Project Assignment
 
-1) _Firebase App._  Create a Firebase project to work on for the remainder of the course. Add a Firebase Web App or Mobile App within the project.
+1) _Firebase App._  Create a Firebase project and in this project, add either an iOS app, Android app, Web app or Unity app.
 1) _Firebase Authentication._ Extend your Firebase app so that it uses Firebase authentication.
 1) _Cloud Firestore._ Extend your Firebase app to use Cloud Firestore in some way.
 1) _App._ Extend your app to do more.
