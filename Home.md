@@ -26,9 +26,9 @@ The following assignments can be completed by searching for relevant documentati
 
 | Assignment                | Points |
 |---------------------------|:------:|
-| Git                       | 10     |
-| JSON                      | 10     |
-| API                       | 10     |
+| Git                       | 12     |
+| JSON                      | 12     |
+| API                       | 12     |
 
 ## Project Assignment
 
@@ -57,22 +57,22 @@ _Submission Instructions_
 * Do not send attachments.  Just write it up directly in the email.
 * Briefly describe what you did since your last progress report.
 * Include a link to your source code repository in __every__ email.
-* __I will not accept late submissions of progress reports.__
-* If your work is a running system that I can access in a browser, include a link to it.
+* If your work is a running system that I can access in a web browser, include a link to it.
 * Progress report submission windows and point values are as follows.
+* __I will not accept late submissions of progress reports.__
 
 _Submission Windows_
 
 | Email              |  Submission Window  | Points |
 |--------------------|---------------------|:------:|
-| Progress Report 1  |    A to B  |    4   |
-| Progress Report 2  |    Sep 14  |    8   |
-| Progress Report 3  |    Sep 28  |    8   |
-| Progress Report 4  |    Oct 12  |    8   |
-| Progress Report 5  |    Oct 26  |    8   |
-| Progress Report 6  |    Nov  9  |    8   |
-| Progress Report 7  |    Nov 23  |    8   |
-| Progress Report 8  |    Dec  7  |    8   |
+| Progress Report 1  |    Jan 25 to Feb 8  |    8   |
+| Progress Report 2  |    Feb 9 to Feb 22  |    8   |
+| Progress Report 3  |    Feb 23 to Mar 8  |    8   |
+| Progress Report 4  |    Mar 9 to Mar 22  |    8   |
+| Progress Report 5  |    Mar 23 to Apr 5  |    8   |
+| Progress Report 6  |    Apr 6 to Apr 19  |    8   |
+| Progress Report 7  |    Apr 20 to May 3  |    8   |
+| Progress Report 8  |    May 4 to May 17  |    8   |
 
 __Important__
 
