@@ -30,18 +30,18 @@ The following assignments must be completed in this course.  They can be complet
 | JSON                      | 10     |
 | API                       | 10     |
 
-## Assignments
+## Project Assignment
 
-You have the option of completing the Firebase Assignment Track (defined below)
+You have the option of completing the Firebase Project Assignment (defined below)
 or defining your own research and development project.
-In addition to the Firebase project, here are some ideas for alternative projects:
+Here are some ideas for alternative projects:
 
 * A video game that makes use of the internet in some way, such as game saves, downloadable content, social media integration, multiplayer, etc.  It can be a game implemented as a Web app, a mobile app or as a desktop app built with a game engine such as Unity, Unreal Engine, GameMaker, etc.
 * A Web app or mobile app to support a business.
 * Research and experimentation to help with a Web app or mobile app you are responsible for at work.
 * Research and experimentation with technologies you find interesting, such as React, Node.js, Laravel, Heroku, Facebook, etc.
 
-If you want to define your own project separate from the Firebase track, you should email me a description of what you propose to do.
+If you want to define your own project, you should email me a description of what you propose to do.
 If I accept your proposal, you're good to go.  However, you must still maintain source code in a repository that I can access,
 and you must submit progress reports that reference changes to the files and folders in your repository that demonstrate continuous progress.
 
@@ -82,37 +82,25 @@ __Advice__
 
 Submit reports at the start of their submission windows.
 
-## Firebase Assignment Track
+## Firebase Project Assignment
 
-The following assignments can be completed by searching for relevant documentation, tutorials and articles.
+The following activities can be completed by searching for relevant documentation, tutorials and articles.
 
-1) _Git._  Create a remote git repository on [GitHub](https://github.com/) and use this for remainder of the course.  Maintain all code you write throughout this course in your remote repository. Each time you send me an email, I will look at your repository to see the state of your work. So that I can access your repository without searching for it, include a link to your remote repository _in all emails you send to me._ If you set your repository to be private, then add me as a collaborator (my GitHub id is _csusbdt_).
-1) _HTML._ Write code that demonstrates your understanding of HTML.
-1) _CSS._ Write code that demonstrates your understanding of CSS.
-1) _Javascript or Typescript._ Write code that demonstrates your understanding of Javascript or Typescript.
-1) _JSON._ Write code that demonstrates your understanding of JSON by creating a simple runnable node.js program or Web page script element that illustrates the use of `JSON.parse` and `JSON.stringify`.
-1) _Firebase Hosting._  Create a Firebase project to work on for the remainder of the course. Use Firebase hosting to publish a web app comprised of a simple webpage. Include link to the deployed web app in your email report and all subsequent email reports.
-1) _Firebase Authentication._ Extend your Firebase web app so that it uses Firebase authentication.  Deploy your changes into your hosted app.
-1) _Cloud Firestore._ Extend your Firebase web app to use Cloud Firestore in some way. Deploy your changes into your hosted app.
-1) _Web App 1._ Extend your web application to do more. Deploy your changes into your hosted app.
-1) _Web App 2._ Extend your web application to do even more. Deploy your changes into your hosted app.
+1) _Firebase App._  Create a Firebase project to work on for the remainder of the course. Add a Firebase Web App or Mobile App within the project.
+1) _Firebase Authentication._ Extend your Firebase app so that it uses Firebase authentication.
+1) _Cloud Firestore._ Extend your Firebase app to use Cloud Firestore in some way.
+1) _App 1._ Extend your app to do more.
+1) _App 2._ Extend your app to do even more.
 
 The point values for assignments are as follows.
 
 | Assignment                | Points |
 |---------------------------|:------:|
-| Git                       | 3      |
-| HTML*                     | 3      |
-| CSS*                      | 3      |
-| Javascript*               | 3      |
-| JSON*                     | 3      |
-| Firebase Hosting**        | 4      |
-| Firebase Authentication** | 4      |
-| Cloud Firestore**         | 5      |
-| Web App 1**               | 5      |
-| Web App 2**               | 7      |
-
-\* For the HTML, CSS, Javascript, and JSON assignments, your repository should contain runnable experiments with source code.  In other words, I should be able to run your source code experiments by copying your files onto my computer and running them on my computer.
+| Firebase App.             | 4      |
+| Firebase Authentication   | 4      |
+| Cloud Firestore           | 5      |
+| App 1                     | 5      |
+| App 2                     | 7      |
 
 \** For the Firebase Hosting, Firebase Authentication, Cloud Firestore, Web App 1 and Web App 2 assignments, the files in the master branch of your repository should reflect what you have deployed with Firebase hosting. After submitting a progress report, commit any non-deployed changes into a separate branch until I respond to your progress report email.  After I evaluate your submission, you can merge these changes back into the master branch.
 ## Course Grade Calculation
