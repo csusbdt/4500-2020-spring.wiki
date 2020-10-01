@@ -1,6 +1,6 @@
 ~~~
 Course              : CSE 4500 Platform Computing
-Quarter             : Fall 2020
+Quarter             : Spring 2021
 Prerequisites       : CSE 2020
 Instructor          : "David Turner" <dturner@csusb.edu>
 Office hours        : by appointment
