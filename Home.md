@@ -18,7 +18,7 @@ I will regularly make myself available on Discord to answer questions.
 
 ## Core Assignments
 
-The following assignments must be completed in this course.  They can be completed by searching for relevant documentation, tutorials and articles.
+The following assignments can be completed by searching for relevant documentation, tutorials and articles.
 
 1) _Git._  Create a remote git repository on [GitHub](https://github.com/) and use this for remainder of the course.  Maintain all code you write throughout this course in your remote repository. Each time you send me an email, I will look at your repository to see the state of your work. So that I can access your repository without searching for it, include a link to your remote repository _in all emails you send to me._ If you set your repository to be private, then add me as a collaborator (my GitHub id is _csusbdt_).
 1) _JSON._ Create a simple Node.js program or Web page script element that illustrates the use of the predefined javascript functions `JSON.parse` and `JSON.stringify`.
@@ -34,7 +34,7 @@ The following assignments must be completed in this course.  They can be complet
 
 You have the option of completing the Firebase Project Assignment (defined below)
 or defining your own research and development project.
-Here are some ideas for alternative projects:
+Here are some examples of alternative projects:
 
 * A video game that makes use of the internet in some way, such as game saves, downloadable content, social media integration, multiplayer, etc.  It can be a game implemented as a Web app, a mobile app or as a desktop app built with a game engine such as Unity, Unreal Engine, GameMaker, etc.
 * A Web app or mobile app to support a business.
@@ -74,7 +74,7 @@ _Submission Windows_
 
 __Important__
 
-Reported progress must be evidenced by changes to your repository. If there are no meaningful changes that demonstrate progress, then you receive zero points for the progress report.  To demonstrate progress, you should normally push source code experiments into your remote repository but you may also report progress by pushing your research notes.
+Reported progress must be evidenced by changes to your repository. If there are no meaningful changes that demonstrate progress, then you receive zero points for the progress report.  To demonstrate progress, you would normally push source code experiments into your remote repository but you may also report progress by pushing your research notes.
 
 I will not accept claims of completing multiple assignments in the email submission periods at the end of the semester.
 
@@ -83,8 +83,6 @@ __Advice__
 Submit reports at the start of their submission windows.
 
 ## Firebase Project Assignment
-
-The following activities can be completed by searching for relevant documentation, tutorials and articles.
 
 1) _Firebase App._  Create a Firebase project to work on for the remainder of the course. Add a Firebase Web App or Mobile App within the project.
 1) _Firebase Authentication._ Extend your Firebase app so that it uses Firebase authentication.
