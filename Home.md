@@ -47,6 +47,14 @@ If you want to define your own project, you should email me a description of wha
 If I accept your proposal, you're good to go.  However, you must still maintain source code in a repository that I can access,
 and you must submit progress reports that reference changes to the files and folders in your repository that demonstrate continuous progress.
 
+## Firebase Project Assignment
+
+1) _Firebase App._  Create a Firebase project to work on for the remainder of the course. Add a Firebase Web App or Mobile App within the project.
+1) _Firebase Authentication._ Extend your Firebase app so that it uses Firebase authentication.
+1) _Cloud Firestore._ Extend your Firebase app to use Cloud Firestore in some way.
+1) _App._ Extend your app to do more.
+1) _App._ Continue to extend your app to do even more.
+
 ## Progress Reports
 
 There are 8 progress reports that you need to submit for this course.
@@ -83,14 +91,6 @@ I will not accept claims of completing multiple assignments in the email submiss
 _Advice_
 
 Submit reports at the start of their submission windows.
-
-## Firebase Project Assignment
-
-1) _Firebase App._  Create a Firebase project to work on for the remainder of the course. Add a Firebase Web App or Mobile App within the project.
-1) _Firebase Authentication._ Extend your Firebase app so that it uses Firebase authentication.
-1) _Cloud Firestore._ Extend your Firebase app to use Cloud Firestore in some way.
-1) _App._ Extend your app to do more.
-1) _App._ Continue to extend your app to do even more.
 
 ## Course Grade Calculation
 
