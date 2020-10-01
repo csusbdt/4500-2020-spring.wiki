@@ -74,13 +74,13 @@ _Submission Windows_
 | Progress Report 7  |    Apr 20 to May 3  |    8   |
 | Progress Report 8  |    May 4 to May 17  |    8   |
 
-__Important__
+_Important_
 
 Reported progress must be evidenced by changes to your repository. If there are no meaningful changes that demonstrate progress, then you receive zero points for the progress report.  To demonstrate progress, you would normally push source code experiments into your remote repository but you may also report progress by pushing your research notes.
 
 I will not accept claims of completing multiple assignments in the email submission periods at the end of the semester.
 
-__Advice__
+_Advice_
 
 Submit reports at the start of their submission windows.
 
@@ -89,20 +89,9 @@ Submit reports at the start of their submission windows.
 1) _Firebase App._  Create a Firebase project to work on for the remainder of the course. Add a Firebase Web App or Mobile App within the project.
 1) _Firebase Authentication._ Extend your Firebase app so that it uses Firebase authentication.
 1) _Cloud Firestore._ Extend your Firebase app to use Cloud Firestore in some way.
-1) _App 1._ Extend your app to do more.
-1) _App 2._ Extend your app to do even more.
+1) _App._ Extend your app to do more.
+1) _App._ Continue to extend your app to do even more.
 
-The point values for assignments are as follows.
-
-| Assignment                | Points |
-|---------------------------|:------:|
-| Firebase App.             | 4      |
-| Firebase Authentication   | 4      |
-| Cloud Firestore           | 5      |
-| App 1                     | 5      |
-| App 2                     | 7      |
-
-\** For the Firebase Hosting, Firebase Authentication, Cloud Firestore, Web App 1 and Web App 2 assignments, the files in the master branch of your repository should reflect what you have deployed with Firebase hosting. After submitting a progress report, commit any non-deployed changes into a separate branch until I respond to your progress report email.  After I evaluate your submission, you can merge these changes back into the master branch.
 ## Course Grade Calculation
 
 There is a total of 100 possible points.
