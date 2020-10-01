@@ -39,7 +39,9 @@ Here are some examples of alternative projects:
 * A video game that makes use of the internet in some way, such as game saves, downloadable content, social media integration, multiplayer, etc.  It can be a game implemented as a Web app, a mobile app or as a desktop app built with a game engine such as Unity, Unreal Engine, GameMaker, etc.
 * A Web app or mobile app to support a business.
 * Research and experimentation to help with a Web app or mobile app you are responsible for at work.
-* Research and experimentation with technologies you find interesting, such as React, Node.js, Laravel, Heroku, Facebook, etc.
+* Research and experimentation with technologies you find interesting, such as virtual reality, React, Node.js, Laravel, Heroku, Facebook, etc.
+* A multi-platform demonstration that lets users interact with application state from a web browser and from an Android or iOS app.
+* Experimentation with other internet-connected devices.
 
 If you want to define your own project, you should email me a description of what you propose to do.
 If I accept your proposal, you're good to go.  However, you must still maintain source code in a repository that I can access,
