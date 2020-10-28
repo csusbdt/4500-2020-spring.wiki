@@ -11,9 +11,11 @@ Office hours        : by appointment
 * Develop mobile, cloud-based or web-based app design and development skills.
 * Learn about cross and multi-platform issues, and virtual reality and social network concepts.
 
+<!--
 ## Discord
 
 I will regularly make myself available on Discord to answer questions.
+-->
 <!-- [Click here to join the Discord server.](https://discord.gg/RntNse4) -->
 
 ## Core Assignments
