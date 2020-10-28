@@ -26,7 +26,7 @@ The following assignments can be completed by searching for relevant documentati
 1) _JSON._ Create a simple Node.js program or Web page script element that illustrates the use of the predefined javascript functions `JSON.parse` and `JSON.stringify`.
 1) _API._ Create a simple Node.js program or Web page script element that retrieves information in JSON format from a public API.  For example, the [Sunset and sunrise times API](https://sunrise-sunset.org/api), but there are many others.  Use JSON.parse to convert the retrieved JSON string into a javascript object and then use this object to display some of the retrieved data.  You can solve the problem in one of the following 2 ways.
    * Write a node.js program.  Call it something like `main.js`.  Use something from the http or https modules to get the data from the Web API and then use `console.log` to display the data in the terminal window.  You don't need to implement a nodejs server to display the data through a browser. 
-   * Create an HTML file with a script element.  Call the file something like `index.html`. In the script element, use XMLHttpRequest, a general purpose library such as jquery or a library provided with the Web API itself to retrieve the JSON data from the API.  Display the retrieved data in the Web page using `document.getElementByID` and `innerHTML` or with some other approach such as a library like jQuery, etc.
+   * Create an HTML file with a script element.  Call the file something like `index.html`. In the script element, use XMLHttpRequest, a general purpose library such as jquery or a library provided with the Web API itself to retrieve the JSON data from the API.  Display the retrieved data in the Web page using `document.getElementById` and `innerHTML` or with some other approach such as a library like jQuery, etc.
 
 | Assignment                | Points |
 |---------------------------|:------:|
@@ -70,6 +70,7 @@ _Submission Instructions_
 * Briefly describe what you did since your last progress report.
 * Include a link to your source code repository in __every__ email.
 * If your work is a running system that I can access in a web browser, include a link to it.
+* If your running system has a login function, include instructions that I can follow to login.
 * Progress report submission windows and point values are as follows.
 * __I will not accept late submissions of progress reports.__
 
