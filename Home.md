@@ -9,7 +9,7 @@ Office hours        : by appointment
 ## Learning Objectives
 
 * Develop mobile, cloud-based or web-based app design and development skills.
-* Learn about cross and multi-platform issues, and virtual reality and social network concepts.
+* Learn about cross and multi-platform issues and virtual reality and social network concepts.
 
 <!--
 ## Discord
