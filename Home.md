@@ -138,7 +138,7 @@ Program readability is important because real­-world programs are read over and
 | Non-redundant | When 2 or more places inside a program need to perform the same activity, is that activity defined as a function and called as such from where it is needed? |
 | Spelling | Are user-defined identifiers free of spelling errors? Are comments and other documentation free of spelling and grammatical errors? |
 | narrow scope | are identifiers  (such as variables and function names) given as narrow a scope as possible? |
-| maximum specificity | are there conditional expressions that can be made more specific<br><br>example: x === -1 is more specific than x < 0 |
+| maximum specificity | are there conditional expressions that can be made more specific?<br><br>example: x === -1 is more specific than x < 0 |
 
 __Academic Integrity__
 
