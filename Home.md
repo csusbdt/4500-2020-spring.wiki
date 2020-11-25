@@ -139,17 +139,10 @@ Program readability is important because real­-world programs are read over and
 | Narrow scope | Are identifiers  (such as variables and function names) given as narrow a scope as possible? |
 | Maximum specificity | Are there conditional expressions that can be made more specific?<br><br>example: x === -1 is more specific than x < 0 |
 
-__Academic Integrity__
+## Academic Integrity
 
-Misrepresentation of your work will lead to a failing grade.
-Do not report work that you did not do.
-You can include code written from others in your work,
-but make sure that you label it as such.
-
-Including code from others is standard practice in software engineering 
-(when allowed by the creator), so you don't need to avoid this.
-But do not give the impression that you wrote code that you simply copied from an article or tutorial.
-State your sources.
+Using code written by others is standard practice in software engineering when allowed by the creator.
+So you can include code written from others in your work, but make sure that you label it as such.
 
 ## Students with disabilities
 
