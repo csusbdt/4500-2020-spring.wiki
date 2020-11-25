@@ -141,7 +141,7 @@ Program readability is important because real­-world programs are read over and
 
 ## Academic Integrity
 
-Using code written by others is standard practice in software engineering when allowed by the creator.
+Using free open source code written by others is standard practice in software engineering.
 So you can include code written from others in your work, but make sure that you label it as such.
 
 ## Students with disabilities
