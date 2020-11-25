@@ -53,10 +53,10 @@ and you must submit progress reports that reference changes to the files and fol
 
 ## Firebase Project Assignment
 
-1) _Firebase App._  Create a Firebase project and in this project, add either an iOS app, Android app, Web app or Unity app.
-1) _Firebase Authentication._ Extend your Firebase app so that it uses Firebase authentication.
-1) _Cloud Firestore._ Extend your Firebase app to use Cloud Firestore in some way.
-1) _App._ Continue to extend and improve your app throughout the remainder of the semester.
+1) _Firebase App._  Create a Firebase project and within this project, add one or more of the following: iOS app, Android app, Web app, Unity app.
+1) _Firebase Authentication._ Extend your Firebase app(s) so that it uses Firebase authentication.
+1) _Cloud Firestore._ Extend your Firebase app(s) to use Cloud Firestore in some way.
+1) _App._ Continue to extend and improve your app(s) throughout the remainder of the semester.
 
 ## Progress Reports
 
