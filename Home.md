@@ -56,8 +56,7 @@ and you must submit progress reports that reference changes to the files and fol
 1) _Firebase App._  Create a Firebase project and in this project, add either an iOS app, Android app, Web app or Unity app.
 1) _Firebase Authentication._ Extend your Firebase app so that it uses Firebase authentication.
 1) _Cloud Firestore._ Extend your Firebase app to use Cloud Firestore in some way.
-1) _App._ Extend your app to do more.
-1) _App._ Continue to extend your app to do even more.
+1) _App._ Continue to extend and improve your app throughout the remainder of the semester.
 
 ## Progress Reports
 
