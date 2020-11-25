@@ -148,9 +148,9 @@ but make sure that you label it as such.
 
 Including code from others is standard practice in software engineering 
 (when allowed by the creator), so you don't need to avoid this.
-But do not try to give the impression that you wrote code that you simply copied.
+But do not give the impression that you wrote code that you simply copied from an article or tutorial.
 State your sources.
 
 ## Students with disabilities
 
-If you are in need of an accommodation for a disability in order to participate in this class, please let me know as soon as possible, and also contact Services to Students with Disabilities at UH-183, (909)537-5238. You are advised to establish a buddy system and alternate in the class if you require assistance in the event of an emergency. Individuals with disabilities should prepare for an emergency ahead of time by instructing a classmate and the instructor.
+If you are in need of an accommodation for a disability in order to participate in this class, please let me know as soon as possible, and also contact Services to Students with Disabilities at UH-183, (909)537-5238.
