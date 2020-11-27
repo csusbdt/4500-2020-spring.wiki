@@ -47,7 +47,7 @@ Here are some examples of alternative projects:
 * A multi-platform demonstration that lets users interact with application state from a web browser and from an Android or iOS app.
 * Experimentation with internet-connected devices other than phones and computers.
 * Research into conspiracy theories about how and why computing apps are used to control the public.
-* A Web app or mobile app that enables a group of individuals to communicate freely without surveillance and censorship from individuals or systems from outside the group.
+* A Web app or mobile app that enables a group of individuals to communicate without surveillance and censorship coming from outside the group.
 
 If you want to define your own project, you should email me a description of what you propose to do.
 If I accept your proposal, you're good to go.  However, you must still maintain source code in a repository that I can access,
