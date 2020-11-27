@@ -46,6 +46,7 @@ Here are some examples of alternative projects:
 * Research and experimentation with technologies you find interesting, such as virtual reality, React, Node.js, Laravel, Heroku, Facebook, etc.
 * A multi-platform demonstration that lets users interact with application state from a web browser and from an Android or iOS app.
 * Experimentation with internet-connected devices other than phones and computers.
+* Research into conspiracy theories about how and why computing apps are used to control the public.
 
 If you want to define your own project, you should email me a description of what you propose to do.
 If I accept your proposal, you're good to go.  However, you must still maintain source code in a repository that I can access,
