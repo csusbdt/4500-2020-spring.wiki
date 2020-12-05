@@ -126,7 +126,7 @@ Program readability is important because real­-world programs are read over and
 | Criterion | Description |
 |-----------|-------------|
 | Patterns | Does the code adhere to patterns? To what degree can you predict how functionality was implemented by remembering a pattern rather than reading code? |
-| Organization | Is source code well organized? |
+| Organization | Is it easy to locate the file that contains specific implementation details?  Within a source code file is it easy to find the code implements specific functionality? |
 | Cleanliness | Have unnecessary variables and logic been removed from the code? |
 | Logical indentation | Does indentation show logical structure? |
 | Consistent indentation | Does indentation follow a consistent policy? |
