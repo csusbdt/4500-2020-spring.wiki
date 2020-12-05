@@ -132,6 +132,8 @@ Program readability is important because real­-world programs are read over and
 | Narrow scope | Are identifiers  (such as variables and function names) given as narrow a scope as possible? |
 | Non-redundant | When 2 or more places inside a program need to perform the same activity, is that activity defined as a function and called as such from where it is needed? |
 | Cleanliness | Have unnecessary variables and logic been removed from the code? |
+| Assertions | Are assertions used to express and verify important preconditions and application state? |
+| Errors | Is the code written to help determine the source of errors that may be otherwise difficult to determine? |
 | Logical indentation | Does indentation show logical structure? |
 | Consistent indentation | Does indentation follow a consistent policy? |
 | Portable indentation | If tabs are used for indentation, are they used everywhere instead of spaces?<br><br> _Keep in mind that tabs display differently in different viewing and editing tools. This is a problem if you mix spaces with tabs to achieve indentation. If you use tabs, then make sure that you do not use spaces anywhere in your code to achieve indentation._ |
