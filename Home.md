@@ -142,7 +142,7 @@ Program readability is important because real­-world programs are read over and
 | Necessary comments | Are comments included when needed? |
 | Unnecessary comments | Are superfluous comments omitted? |
 | Spelling | Are user-defined identifiers free of spelling errors? Are comments and other documentation free of spelling and grammatical errors? |
-| Maximum specificity | Are there conditional expressions that can be made more specific?<br><br>example: x === -1 is more specific than x < 0 |
+| Maximum specificity | Are there conditional expressions that can be made more specific?<br><br>example: x === -1 is more specific than x < 0<br><br>This criterion is similar to _narrow scope_ but I put it last because I prefer to violate this rule sometimes. |
 
 ## Academic Integrity
 
