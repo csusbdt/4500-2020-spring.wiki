@@ -37,7 +37,7 @@ The following assignments can be completed by searching for relevant documentati
 ## Project Assignment
 
 You have the option of completing the Firebase Project Assignment (defined below)
-or defining your own alternative research and development project.
+or defining your own alternative research and development project (defined by you).
 Here are some examples of alternative projects:
 
 * A video game that makes use of the internet in some way, such as game saves, downloadable content, social media integration, multiplayer, etc.  It can be a game implemented as a Web app, a mobile app or as a desktop app built with a game engine such as Unity, Unreal Engine, GameMaker, etc.
