@@ -98,8 +98,6 @@ _Important_
 
 Reported progress must be evidenced by changes to your repository. If there are no meaningful changes that demonstrate progress, then you receive zero points for the progress report.  To demonstrate progress, you would normally push source code experiments into your remote repository but you may also report progress by pushing your research notes.  Code that you submit does not need to be complete or run without errors.
 
-I will not accept claims of completing multiple assignments in the final email submission period at the end of the semester.
-
 _Advice_
 
 Submit reports at the start of their submission windows.
