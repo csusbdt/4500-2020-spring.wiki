@@ -60,6 +60,11 @@ and you must submit progress reports that reference changes to the files and fol
 1) _Cloud Firestore._ Extend your Firebase app(s) to use Cloud Firestore in some way.
 1) _App._ Continue to extend and improve your app(s) throughout the remainder of the semester.
 
+_How do I define my own project?_
+
+You can use the way I described the Firebase project assignment above to describe your own project.
+Include your brief project description in every progress report email you send to me.
+
 ## Progress Reports
 
 There are 8 progress reports that you need to submit for this course.
@@ -68,6 +73,7 @@ _Submission Instructions_
 
 * Submissions are done by email to dturner@csusb.edu.
 * Do not send attachments.  Just write it up directly in the email.
+* Include your project description (or the Firebase project description) in every progress report email you send to me.
 * Briefly describe what you did since your last progress report.
 * Include a link to your source code repository in __every__ email.
 * If your work is a running system that I can access in a web browser, include a link to it.
